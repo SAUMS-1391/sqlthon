@@ -5,6 +5,9 @@ repo_url: https://github.com/SAUMS-1391/sqlthon
 theme:
   name: material
 
+extra_css:
+  - stylesheets/extra.css
+
 docs_dir: docs
 
 nav:
