@@ -6,8 +6,8 @@ build:
     python: "3.10"
 
 mkdocs:
-  configuration: mkdocs.yml
+  configuration: docs/settings/mkdocs.yml
 
 python:
   install:
-    - requirements: docs/requirements.txt
+    - requirements: docs/settings/requirements.txt
